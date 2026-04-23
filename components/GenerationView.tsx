@@ -46,7 +46,7 @@ export default function GenerationView({
       const { worldLabsClient } = await import('@/lib/worldlabs')
 
       const response = await worldLabsClient.generateFrom3D({
-        type: mode,
+        type: mode === 'photo' ? 'image' : 'text',
         input,
         parameters: {
           quality: 'standard',
