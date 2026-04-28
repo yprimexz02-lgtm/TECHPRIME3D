@@ -1,12 +1,51 @@
-# PrimeTech3D
+# 🎨 PrimeTech3D
 
-Gerador de modelos 3D usando tecnologia World Labs. Transforme fotos ou descrições de texto em modelos 3D incríveis.
+> **Gerador Profissional de Modelos 3D com IA**  
+> Transforme fotos ou descrições de texto em modelos 3D incríveis usando tecnologia World Labs.
 
 ![PrimeTech3D](https://img.shields.io/badge/Next.js-16.2.4-black?style=for-the-badge&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)
-![Three.js](https://img.shields.io/badge/Three.js-Latest-black?style=for-the-badge&logo=three.js)
+![Three.js](https://img.shields.io/badge/Three.js-0.184-black?style=for-the-badge&logo=three.js)
+![React](https://img.shields.io/badge/React-19.2.4-blue?style=for-the-badge&logo=react)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
-## 🚀 Características
+---
+
+## 📋 Sobre o Projeto
+
+**PrimeTech3D** é uma aplicação web moderna que permite gerar modelos 3D de alta qualidade a partir de fotos ou descrições de texto, utilizando a poderosa API do World Labs combinada com visualização interativa em Three.js.
+
+### 🎯 Problema Resolvido
+
+Criar modelos 3D tradicionalmente requer:
+- **Habilidades técnicas avançadas** em software 3D
+- **Horas ou dias** de trabalho manual
+- **Equipamentos caros** de captura 3D
+- **Conhecimento especializado** em modelagem
+
+### 💡 Nossa Solução
+
+Uma plataforma intuitiva que oferece:
+
+## 📸 Screenshots
+
+### Tela Inicial
+![Home](docs/images/home.png)
+*Escolha entre upload de foto ou descrição de texto*
+
+### Interface de Geração
+![Generation](docs/images/generation-photo.png)
+*Interface intuitiva com controles de parâmetros*
+
+### Visualizador 3D
+![Viewer](docs/images/viewer-3d.png)
+*Preview interativo com controles de órbita*
+
+### Histórico de Gerações
+![History](docs/images/history.png)
+*Acesse e gerencie suas criações anteriores*
+
+---
 
 - **Dual Input Mode**: Escolha entre upload de foto ou descrição de texto
 - **Geração 3D em Tempo Real**: Integração com World Labs API
